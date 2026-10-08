@@ -162,9 +162,6 @@ cython_debug/
 #.idea/
 /km_bot.db
 
-.dockerignore
-Dockerfile
-
 *.sql.qodo
 .qodo
 /db_actions.sql
