@@ -162,9 +162,19 @@ cython_debug/
 #.idea/
 /km_bot.db
 
-.dockerignore
-Dockerfile
-
 *.sql.qodo
 .qodo
 /db_actions.sql
+
+# KM Bot runtime data (downloaded timetables, PDFs, SQLite databases, logs)
+/data/
+/extra_files/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+/tmp/
+
+# Local deployment configuration (server details)
+deploy.config.ps1
+deploy.config.sh
